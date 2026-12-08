@@ -28,7 +28,13 @@ export default async function BlogPage() {
         {blogs.map((blog) => (
           <Link className="blog-card" href={`/blog/${blog.slug}`} key={blog.id}>
             {blog.imageUrl && (
-              <Image src={blog.imageUrl} alt="" width={900} height={600} />
+              <Image
+                src={blog.imageUrl}
+                alt=""
+                width={900}
+                height={600}
+                unoptimized
+              />
             )}
             <div className="blog-card__copy">
               <span className="eyebrow">Journal</span>

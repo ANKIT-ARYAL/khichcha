@@ -37,6 +37,7 @@ export default async function BlogPost({
             width={900}
             height={1100}
             priority
+            unoptimized
           />
         )}
       </div>
